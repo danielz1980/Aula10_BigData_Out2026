@@ -1,3 +1,5 @@
+# Atividade 02 da Aula 08
+
 numeros = []
 
 while True:
