@@ -54,4 +54,5 @@ while True:
 
     continua = input("\nDeseja continuar [S/N] ? ").upper()[0]
     if continua == "N":
+        print(f'\nPrograma encerrado.')
         break
